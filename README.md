@@ -15,10 +15,10 @@ Starter Claude Code plugin that bundles one example of each component: a skill, 
 ## Installation
 
 ```
-/plugin install my-plugin --marketplace <owner>/<repo>
+/plugin install my-plugin --marketplace Mejren72/my-plugin
 ```
 
-Replace `<owner>/<repo>` with the GitHub repository that holds the marketplace listing this plugin. Requires Claude Code 2.1.275 or later.
+Requires Claude Code 2.1.275 or later.
 
 ## Usage
 
