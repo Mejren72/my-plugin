@@ -1,0 +1,12 @@
+{
+  "name": "my-marketplace",
+  "description": "Marketplace for my-plugin, a starter Claude Code plugin.",
+  "owner": { "name": "Mejren Al-Binali" },
+  "plugins": [
+    {
+      "name": "my-plugin",
+      "source": "./",
+      "description": "Starter Claude Code plugin with one example skill."
+    }
+  ]
+}
